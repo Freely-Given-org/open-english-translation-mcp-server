@@ -8,7 +8,7 @@ services:
     container_name: oet-mcp-server
     restart: unless-stopped
     environment:
-      - MCP_PROXY_DEBUG=true
+      - MCP_PROXY_DEBUG=false
     healthcheck:
       test: ["CMD", "/app/.venv/bin/python", "/app/scripts/healthcheck.py"]
       interval: 30s
@@ -26,8 +26,6 @@ services:
       traefik.http.routers.oet-mcp-freely-given.tls.certresolver: cloudflare
       traefik.http.services.oet-mcp-freely-given.loadbalancer.server.port: 8080
       traefik.http.services.oet-mcp-freely-given.loadbalancer.server.scheme: http
-      traefik.tls.stores.default.defaultgeneratedcert.resolver: cloudflare
-      traefik.tls.stores.default.defaultgeneratedcert.domain.main: mcp.freely-given.org
 
 networks:
   proxy:
