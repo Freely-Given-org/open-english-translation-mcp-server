@@ -1,5 +1,11 @@
 # Open English Translation (OET) MCP Server
 
+[![Docker image build](https://github.com/Freely-Given-org/open-english-translation-mcp-server/actions/workflows/docker-publish.yml/badge.svg?branch=main)](https://github.com/Freely-Given-org/open-english-translation-mcp-server/actions/workflows/docker-publish.yml)
+[![PyPI version](https://img.shields.io/pypi/v/oet-mcp-server)](https://pypi.org/project/oet-mcp-server/)
+[![Python version](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2FFreely-Given-org%2Fopen-english-translation-mcp-server%2Fmain%2Fpyproject.toml&label=python)](https://github.com/Freely-Given-org/open-english-translation-mcp-server/blob/main/pyproject.toml)
+[![Code licence](https://img.shields.io/github/license/Freely-Given-org/open-english-translation-mcp-server?label=code%20licence)](https://github.com/Freely-Given-org/open-english-translation-mcp-server/blob/main/LICENSE)
+[![OET text licence: CC BY-SA 4.0](https://img.shields.io/badge/OET%20text%20licence-CC%20BY--SA%204.0-blue)](https://creativecommons.org/licenses/by-sa/4.0/)
+
 An official **Model Context Protocol (MCP)** server providing Large Language Models (LLMs) with high-speed, structured access to the **Open English Translation (OET)** of the Bible.
 
 The OET design specifications are at [OET.Bible](https://OET.Bible). The OET text is available on [GitHub here](https://github.com/Freely-Given-org/OpenEnglishTranslation--OET).
